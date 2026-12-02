@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9キャラ心理学 各種資格取得講座のご案内</title>
+<meta name="description" content="9キャラ心理学の各種資格取得講座（カードコーチ・診断士・W資格）のご案内。生きづらさを抱える女性が自分らしさを取り戻すサポートを、あなたのお仕事に。">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* ===== 申込ボタンのリンク先 =====
+   STORES( belovedcareer.stores.jp )へリンク済み。変更時は各ボタンの href を差し替え。 */
+:root{
+  --bg:#fcf9fd;--cream:#f7f0f9;--card:#fff;
+  --ink:#625a6a;--ink-soft:#a79cb2;
+  --pink:#ebb2cd;--pink-soft:#fceaf3;--pink-deep:#c088ab;
+  --lav:#d3c6ec;--purple:#b0a2df;--purple-deep:#8f80bd;
+  --gold:#dcbd84;--line:#f1e8f3;
+  --shadow:0 14px 36px rgba(150,120,170,.15);--shadow-sm:0 8px 20px rgba(150,120,170,.12);
+  --radius:22px;--maxw:960px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased;letter-spacing:.012em;padding-bottom:78px}
+img{max-width:100%;display:block}
+.serif{font-family:"Zen Maru Gothic","Zen Kaku Gothic New",sans-serif}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.narrow{max-width:760px}
+section[id],.course-detail{scroll-margin-top:74px}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:50;background:rgba(253,247,251,.9);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--line)}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px}
+.brand{font-weight:900;font-size:15px;color:var(--purple-deep);line-height:1.25}
+.brand small{display:block;font-weight:500;font-size:10.5px;color:var(--ink-soft)}
+.head-cta{flex:none;background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px rgba(154,128,207,.35)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;border-radius:999px;padding:17px 30px;font-size:16px;line-height:1.4;text-align:center;transition:transform .15s,box-shadow .15s}
+.btn-primary{background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;box-shadow:0 12px 26px rgba(154,128,207,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(154,128,207,.5)}
+.btn-wide{width:100%;max-width:440px}
+.cta-row{display:flex;flex-direction:column;align-items:center;gap:12px;margin:26px 0}
+
+/* hero */
+.hero{background:linear-gradient(180deg,#fbeaf4,var(--bg));padding:0 0 42px}
+.hero-photo img{width:100%;display:block}
+.hero-lead{text-align:center;padding:28px 0 0}
+.hero-lead p{color:var(--purple-deep);font-size:15px;margin:0 auto;max-width:600px;font-weight:500}
+
+/* sections */
+section{padding:50px 0}
+.sec-head{text-align:center;margin-bottom:30px}
+.script{font-family:"Playfair Display",serif;font-style:italic;color:var(--pink-deep);font-weight:600;font-size:22px;line-height:1;display:block;margin-bottom:10px;letter-spacing:.02em}
+.sec-title{font-size:23px;line-height:1.5;margin:0;font-weight:700}
+.sec-title .hl{background:linear-gradient(transparent 60%, rgba(214,183,230,.8) 60%);padding:0 .1em}
+.sec-lead{color:var(--ink-soft);margin:14px auto 0;max-width:640px;font-size:14.5px}
+.alt{background:#fff}
+.soft{background:linear-gradient(180deg,var(--cream),var(--bg))}
+.lead-tint{background:linear-gradient(180deg,#f6eefb,var(--bg))}
+
+/* statement */
+.statement{text-align:center}
+.statement .big{font-family:"Zen Maru Gothic",sans-serif;font-size:20px;font-weight:700;line-height:1.9;color:var(--ink)}
+.statement .big em{font-style:normal;color:var(--pink-deep)}
+.statement p{color:var(--ink-soft);margin:14px auto 0;max-width:560px;font-size:14.5px}
+
+/* 現代の課題 */
+.issue-circles{list-style:none;margin:24px auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:16px;max-width:520px}
+.issue-circles li{flex:0 0 calc((100% - 32px)/3);max-width:152px;aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,#f3e3f4,#e7ddf6);box-shadow:0 10px 24px rgba(150,120,170,.2);display:flex;align-items:center;justify-content:center;text-align:center;font-size:clamp(10.5px,2.7vw,12.5px);font-weight:700;color:var(--purple-deep);padding:10px;line-height:1.45;animation:float 4.5s ease-in-out infinite}
+.issue-circles li:nth-child(2n){background:linear-gradient(135deg,#fbe4ef,#efdff6);animation-delay:.7s}
+.issue-circles li:nth-child(3n){animation-delay:1.4s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media(prefers-reduced-motion:reduce){.issue-circles li{animation:none}}
+.arrow-down{text-align:center;color:var(--pink);font-size:26px;margin:18px 0 6px;line-height:1}
+.solve{background:linear-gradient(135deg,#fdeef6,#f3ecfb);border:1.5px dashed var(--pink);border-radius:18px;padding:22px;text-align:center}
+.solve .lead2{font-size:15px;font-weight:700;color:var(--ink);margin:0 0 8px}
+.solve .key{font-family:"Zen Maru Gothic",sans-serif;font-size:19px;font-weight:700;color:var(--pink-deep);margin:0}
+
+/* 9キャラ faces */
+.faces{display:grid;grid-template-columns:repeat(3,auto);gap:14px 22px;justify-content:center;margin:16px auto 0}
+.faces img{width:66px;height:66px}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:11px 18px;font-weight:600;font-size:14px;box-shadow:var(--shadow-sm);display:flex;gap:9px;align-items:center}
+.chips span .d{width:9px;height:9px;border-radius:50%}
+.d-pink{background:var(--pink)}.d-lav{background:var(--lav)}.d-purple{background:var(--purple)}.d-deep{background:var(--purple-deep)}.d-gold{background:#e3c68a}
+
+/* 実績 stats */
+.stats{display:grid;gap:12px;margin-top:8px}
+.stats .st{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-sm);padding:16px;text-align:center}
+.stats .st b{display:block;font-family:"Playfair Display",serif;color:var(--pink-deep);font-size:26px;line-height:1.1}
+.stats .st span{font-size:12.5px;color:var(--ink-soft);font-weight:600}
+@media(min-width:720px){.stats{grid-template-columns:1fr 1fr 1fr}}
+
+/* 3資格カード */
+.course-nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:0 0 24px}
+.course-nav a{background:#fff;border:1.5px solid var(--lav);color:var(--purple-deep);text-decoration:none;font-weight:700;font-size:13.5px;padding:11px 18px;border-radius:999px;box-shadow:var(--shadow-sm);transition:background .15s,color .15s,border-color .15s}
+.course-nav a:hover{background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;border-color:transparent}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:1fr}.g3{grid-template-columns:1fr}
+.course-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden;text-align:center;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.course-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.course-card .cc-ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--cream)}
+.course-card .cc-ph img{width:100%;height:100%;object-fit:cover}
+.course-card .cno{position:absolute;top:10px;left:10px;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;box-shadow:0 6px 14px rgba(154,128,207,.45)}
+.course-card .cc-bd{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.course-card h3{margin:0 0 8px;font-size:16px;line-height:1.5}
+.course-card .price{font-family:"Playfair Display",serif;color:var(--pink-deep);font-weight:600;font-size:20px;margin:0 0 4px}
+.course-card .price small{font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;color:var(--ink-soft);font-weight:500}
+.course-card .dur{display:inline-block;background:var(--cream);color:var(--purple-deep);font-weight:700;font-size:12px;padding:5px 13px;border-radius:999px;margin:4px auto 12px}
+.course-card .more{margin-top:auto;color:var(--purple-deep);font-weight:700;font-size:13px;border-bottom:1.5px solid var(--lav);align-self:center;padding-bottom:1px}
+.course-card.is-w{border:2px solid var(--pink)}
+.cc-ph .pop{position:absolute;top:10px;right:10px;background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;font-weight:800;font-size:11px;padding:5px 11px;border-radius:999px;box-shadow:0 4px 10px rgba(154,128,207,.5)}
+
+/* 比較表 */
+.ctable-wrap{overflow-x:auto;margin-top:26px;-webkit-overflow-scrolling:touch}
+.ctable{border-collapse:separate;border-spacing:0;min-width:600px;width:100%;background:#fff;border-radius:16px;overflow:hidden;box-shadow:var(--shadow-sm);font-size:13.5px}
+.ctable th,.ctable td{padding:12px 10px;text-align:center;border-bottom:1px solid var(--line)}
+.ctable thead th{background:#f4c9dd;color:#a8577f;font-weight:700;font-size:12.5px}
+.ctable thead .cap{color:#b07f9a}
+.ctable tbody th{text-align:left;font-weight:700;background:var(--cream);color:var(--purple-deep);white-space:nowrap}
+.ctable .val{font-family:"Playfair Display",serif;color:var(--pink-deep);font-weight:600}
+.ctable tr.is-w td,.ctable tr.is-w th{background:#fdeef6}
+.ctable .mark{font-size:16px;font-weight:900;color:var(--pink-deep)}
+.ctable .cap{font-size:11px;color:var(--ink-soft);font-weight:500}
+
+/* 各資格 詳細 */
+.course-detail{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden;margin-bottom:22px}
+.course-detail.is-w{border:2px solid var(--pink)}
+.course-detail .ph{aspect-ratio:16/10;overflow:hidden;background:var(--cream)}
+.course-detail .ph img{width:100%;height:100%;object-fit:cover}
+.course-detail .bd{padding:24px 22px}
+.course-detail .cno{color:var(--purple-deep);font-weight:900;font-size:12.5px;letter-spacing:.06em}
+.course-detail h3{margin:4px 0 10px;font-size:20px}
+.cd-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.cd-price{background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;font-weight:800;font-size:14px;padding:6px 15px;border-radius:999px;font-family:"Playfair Display",serif}
+.cd-price span{font-family:"Zen Kaku Gothic New",sans-serif;font-size:11.5px;font-weight:600}
+.cd-dur{background:var(--cream);color:var(--purple-deep);font-weight:700;font-size:12.5px;padding:6px 14px;border-radius:999px}
+.course-detail .intro{margin:0 0 12px;font-size:14px}
+.btn-sm{display:inline-flex;align-items:center;gap:6px;background:#fff;border:2px solid var(--lav);color:var(--purple-deep);text-decoration:none;font-weight:700;font-size:13.5px;padding:11px 18px;border-radius:999px;margin-top:12px;transition:background .15s,color .15s,border-color .15s}
+.btn-sm:hover{background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;border-color:transparent}
+@media(min-width:720px){.course-detail .ph{aspect-ratio:auto;height:340px}}
+
+/* アコーディオン */
+.acc{border:1px solid var(--line);border-radius:12px;margin-bottom:9px;overflow:hidden;background:var(--bg)}
+.acc>summary{list-style:none;cursor:pointer;padding:13px 40px 13px 15px;font-weight:700;font-size:13.5px;color:var(--purple-deep);position:relative}
+.acc>summary::-webkit-details-marker{display:none}
+.acc>summary::after{content:"+";position:absolute;right:15px;top:50%;transform:translateY(-50%);color:var(--pink);font-weight:900;font-size:19px;transition:transform .2s}
+.acc[open]>summary::after{transform:translateY(-50%) rotate(45deg)}
+.acc .inner{padding:2px 15px 15px}
+.acc .inner p{margin:0 0 8px;font-size:13.5px;color:var(--ink)}
+.mini-list{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.mini-list li{padding-left:20px;position:relative;font-size:13px;color:var(--ink)}
+.mini-list li::before{content:"";position:absolute;left:3px;top:7px;width:8px;height:8px;border-radius:50%;background:var(--pink)}
+.curr-chips{display:flex;flex-wrap:wrap;gap:7px}
+.curr-chips span{background:var(--cream);border-radius:999px;padding:6px 13px;font-size:12.5px;font-weight:600;color:var(--purple-deep)}
+.oyako-big{width:100%;border-radius:12px;margin-top:6px;box-shadow:var(--shadow-sm)}
+.wsugoi{background:linear-gradient(135deg,#fdeef6,#f3ecfb);border-radius:12px;padding:14px;margin:0}
+.wsugoi p{margin:0;font-size:13.5px}
+/* 特典 */
+.perks{display:grid;gap:10px}
+.perk{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.perk .ic{flex:none;width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px}
+.perk h4{margin:0 0 2px;font-size:13.5px;line-height:1.5}
+.perk .pr{color:var(--purple-deep);font-weight:800;font-size:11.5px}
+.perk p{margin:3px 0 0;color:var(--ink-soft);font-size:12.5px}
+.perk.plus{border:1.5px solid var(--pink)}
+
+/* 声 */
+.voice{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);padding:18px 16px}
+.voice .stars{color:var(--gold);font-size:13px;letter-spacing:2px;margin-bottom:8px}
+.voice p{margin:0 0 12px;font-size:13.5px}
+.voice .name{display:flex;align-items:center;gap:11px;border-top:1px dashed var(--line);padding-top:12px}
+.voice .ic{flex:none;width:50px;height:50px;border-radius:50%;background:var(--pink-soft);object-fit:cover;overflow:hidden}
+.voice .name b{font-size:13.5px;display:block}
+.voice .name small{color:var(--ink-soft);font-size:11.5px}
+
+/* 3つの魅力 */
+.merit{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:24px 20px;position:relative;padding-top:30px}
+.merit .no{position:absolute;top:-16px;left:20px;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;box-shadow:0 8px 16px rgba(154,128,207,.4)}
+.merit h3{margin:0 0 8px;font-size:16px}
+.merit p{margin:0;color:var(--ink-soft);font-size:13.5px}
+.group-photo{margin-top:26px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.group-photo img{width:100%;display:block}
+.group-photo .cap{text-align:center;font-size:13.5px;font-weight:700;color:var(--purple-deep);padding:12px}
+
+/* 概要 */
+.spec{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden}
+.spec .row{display:grid;grid-template-columns:1fr;border-bottom:1px solid var(--line)}
+.spec .row:last-child{border-bottom:0}
+.spec .k{background:var(--cream);font-weight:700;padding:12px 18px;font-size:13.5px;color:var(--purple-deep)}
+.spec .v{padding:13px 18px;font-size:14px}
+.spec .v small{color:var(--ink-soft);font-size:12px;display:block;margin-top:6px}
+@media(min-width:720px){.spec .row{grid-template-columns:190px 1fr}.spec .k{border-right:1px solid var(--line)}}
+
+/* FAQ */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-sm);margin-bottom:11px;overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:15px 44px 15px 18px;font-weight:700;position:relative;font-size:14.5px;line-height:1.6}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";color:var(--pink);font-weight:700;margin-right:9px;font-family:"Zen Maru Gothic",sans-serif;font-size:16px}
+.faq summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);color:var(--purple);font-weight:900;font-size:21px;transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq .a{padding:0 18px 16px;color:var(--ink-soft);font-size:13.5px;border-top:1px dashed var(--line);padding-top:13px}
+.faq .a a{color:var(--purple-deep)}
+
+/* 講師 */
+.teacher{display:grid;gap:22px;align-items:start}
+.teacher .photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.teacher .name b{font-size:19px;display:block}
+.teacher .name small{color:var(--ink-soft);font-size:12.5px}
+.teacher p{font-size:14px;margin:12px 0 0}
+.teacher .vision{background:var(--cream);border-radius:14px;padding:16px;margin-top:16px}
+.teacher .vision b{color:var(--pink-deep);font-size:15px;display:block;font-family:"Zen Maru Gothic",sans-serif}
+@media(min-width:720px){.teacher{grid-template-columns:.8fr 1.2fr}.teacher .photo{position:sticky;top:80px}}
+
+/* 最終CTA */
+.final{background:radial-gradient(700px 280px at 20% 0%, rgba(154,128,207,.5), transparent 60%),linear-gradient(135deg,var(--purple),var(--pink));color:#fff;text-align:center;padding:54px 0}
+.final h2{font-size:22px;line-height:1.6;margin:0 0 16px;font-weight:700;color:#fff;text-shadow:0 1px 2px rgba(120,90,150,.25)}
+.final p{color:#fff;opacity:.96;max-width:580px;margin:0 auto 10px;font-size:14.5px}
+.final .btn-primary{background:#fff;color:var(--purple-deep)}
+
+/* footer */
+.foot{background:#fff;border-top:1px solid var(--line);text-align:center;padding:28px 20px;font-size:12.5px;color:var(--ink-soft)}
+.foot b{color:var(--ink);display:block;margin-bottom:4px;font-size:13.5px}
+.foot a{color:var(--purple-deep)}
+
+/* sticky CTA */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(253,247,251,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 16px;box-shadow:0 -6px 20px rgba(150,120,170,.14)}
+.sticky-cta .btn{width:100%;padding:14px;font-size:15px}
+
+@media(min-width:720px){
+  .sec-title{font-size:29px}.script{font-size:26px}
+  .g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}
+  .sticky-cta{display:none}body{padding-bottom:0}
+  .hero-lead{padding:34px 0 0}.hero-lead p{font-size:16px}
+  .faces img{width:78px;height:78px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <div class="brand serif">9キャラ心理学<small>各種資格取得講座のご案内</small></div>
+    <a class="head-cta" href="https://belovedcareer.stores.jp/?category_id=61fb1dbde85926248503a2a2" target="_blank" rel="noopener">お申込みはこちら</a>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <picture class="hero-photo">
+    <source media="(min-width:760px)" srcset="img/hero-pc.webp">
+    <img src="img/hero-sp.webp" alt="9キャラ心理学をお仕事に。各種資格取得講座">
+  </picture>
+  <div class="wrap narrow hero-lead">
+    <p>生きづらさを抱える女性が、自分らしさを取り戻していく。<br>その伴走を、あなたのお仕事に。</p>
+    <div class="cta-row" style="margin-bottom:0"><a class="btn btn-primary btn-wide" href="#courses">資格の種類を見る</a></div>
+  </div>
+</section>
+
+<!-- ===== 現代の課題 ===== -->
+<section class="lead-tint">
+  <div class="wrap narrow">
+    <div class="sec-head"><span class="script">Issue</span><h2 class="sec-title serif">現代女性の生きづらさ</h2></div>
+    <p style="text-align:center;font-size:14.5px;margin:0 auto;max-width:600px">仕事と家庭の役割、外見への規範、ライフイベントのプレッシャー、経済的な不安。今を生きる女性には、さまざまな「生きづらさ」が重なっています。</p>
+    <ul class="issue-circles">
+      <li>キャリアと<br>ライフイベントの両立</li>
+      <li>家事・育児・介護の<br>負担のかたより</li>
+      <li>結婚・出産や<br>性別役割への期待</li>
+      <li>ルッキズムや<br>「女性らしさ」の圧力</li>
+      <li>経済的な不安・<br>孤立・メンタルの不調</li>
+    </ul>
+    <div class="arrow-down">▼</div>
+    <div class="solve">
+      <p class="lead2">こうした生きづらさは、自分のパーソナリティを知ることと、パーソナリティを扱う能力を手に入れることで解消へ導くことができます。</p>
+      <p style="margin:14px 0 4px;font-weight:700;color:var(--ink)">それが</p>
+      <p class="key">自分を生きる × 自分を活かす</p>
+      <p style="margin:8px 0 0;font-size:14px;font-weight:600;color:var(--ink)">9キャラ心理学によって得られる力です。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9キャラ心理学とは ===== -->
+<section>
+  <div class="wrap narrow">
+    <div class="sec-head"><span class="script">Method</span><h2 class="sec-title serif">9キャラ心理学とは？</h2></div>
+    <div class="statement">
+      <p class="big">パーソナリティに合わせた、<br><em>オーダーメイド型</em>の心理学。</p>
+      <p>パーソナリティとは、その人らしさをつくる行動や考え方の特徴（人格・個性）。一人ひとり、うまくいく方法は違います。9つのキャラクターで、あなたらしさを読み解きます。</p>
+    </div>
+    <div class="faces">
+      <img src="img/face-1.png" alt="9キャラ心理学のキャラクター">
+      <img src="img/face-2.png" alt="">
+      <img src="img/face-3.png" alt="">
+      <img src="img/face-4.png" alt="">
+      <img src="img/face-5.png" alt="">
+      <img src="img/face-6.png" alt="">
+      <img src="img/face-7.png" alt="">
+      <img src="img/face-8.png" alt="">
+      <img src="img/face-9.png" alt="">
+    </div>
+    <div class="stats" style="margin-top:26px">
+      <div class="st"><b>約2,000名</b><span>キャリアグラム診断・おやこグラム診断の受診実績</span></div>
+      <div class="st"><b>TOP10</b><span>セットアップダイアリーが手帳総選挙で入賞</span></div>
+      <div class="st"><b>100名以上</b><span>全国で活躍するコーチ・診断士</span></div>
+    </div>
+    <div class="sec-head" style="margin:38px 0 18px"><h3 class="sec-title serif" style="font-size:18px">ベースにある5つの学び</h3></div>
+    <div class="chips">
+      <span><i class="d d-pink"></i>エニアグラム（9タイプ）</span>
+      <span><i class="d d-lav"></i>コーチングスキル</span>
+      <span><i class="d d-purple"></i>インナーチャイルド心理学</span>
+      <span><i class="d d-deep"></i>認知行動療法</span>
+      <span><i class="d d-gold"></i>アドラー心理学</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 選べる3つの資格取得講座 ===== -->
+<section class="soft" id="courses">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="script">Courses</span>
+      <h2 class="sec-title serif">選べる<span class="hl">3つの資格取得講座</span></h2>
+      <p class="sec-lead">気になる資格をタップすると、その講座の説明にジャンプします。</p>
+    </div>
+    <div class="course-nav">
+      <a href="#course1">カードコーチ</a>
+      <a href="#course2">診断士</a>
+      <a href="#courseW">W資格取得講座</a>
+    </div>
+    <div class="grid g3">
+      <a class="course-card" href="#course1">
+        <div class="cc-ph"><span class="cno">1</span><img src="img/cards.png" alt="カードコーチ養成講座"></div>
+        <div class="cc-bd"><h3>カードコーチ<br>養成講座</h3><p class="price">¥28,000<small>（税込）</small></p><span class="dur">2コマ</span><span class="more">詳しく見る ↓</span></div>
+      </a>
+      <a class="course-card is-w" href="#course2">
+        <div class="cc-ph"><span class="cno">2</span><span class="pop">👑いちばん人気</span><img src="img/session.png" alt="診断士養成講座"></div>
+        <div class="cc-bd"><h3>診断士<br>養成講座</h3><p class="price">¥118,000<small>（税込）</small></p><span class="dur">5コマ</span><span class="more">詳しく見る ↓</span></div>
+      </a>
+      <a class="course-card" href="#courseW">
+        <div class="cc-ph"><span class="cno">W</span><img src="img/tools.png" alt="W資格取得講座"></div>
+        <div class="cc-bd"><h3>W資格取得講座<br><small style="font-weight:600;font-size:11.5px;color:var(--ink-soft)">カードコーチ＋診断士</small></h3><p class="price">¥148,000<small>（税込）</small></p><span class="dur">7コマ</span><span class="more">詳しく見る ↓</span></div>
+      </a>
+    </div>
+
+    <div class="ctable-wrap">
+      <table class="ctable">
+        <thead>
+          <tr><th>講座名</th><th>受講料</th><th>コマ数<br><span class="cap">(1コマ=3時間)</span></th><th>受講期間</th><th>難易度</th><th>収益化のしやすさ<br><span class="cap">(提供価格)</span></th></tr>
+        </thead>
+        <tbody>
+          <tr><th>カードコーチ養成講座</th><td class="val">¥28,000</td><td>2コマ</td><td>短期</td><td>初級</td><td><span class="mark">△</span></td></tr>
+          <tr class="is-w"><th><span class="cap" style="color:var(--pink-deep);font-weight:700">👑 いちばん人気</span><br>診断士養成講座</th><td class="val">¥118,000</td><td>5コマ</td><td>中期</td><td>中級</td><td><span class="mark">◯</span></td></tr>
+          <tr><th>W資格取得講座</th><td class="val">¥148,000</td><td>7コマ</td><td>長期</td><td>初級〜中級</td><td><span class="mark">◎</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 各資格の詳細 ===== -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="script">Qualifications</span><h2 class="sec-title serif">各資格のご紹介</h2></div>
+
+    <!-- ① カードコーチ -->
+    <div class="course-detail" id="course1">
+      <div class="ph"><img src="img/cards.png" alt="カードコーチ養成講座"></div>
+      <div class="bd">
+        <span class="cno">CARD COACH</span>
+        <h3 class="serif">カードコーチ養成講座</h3>
+        <div class="cd-meta"><span class="cd-price">¥28,000<span>（税込）</span></span><span class="cd-dur">2コマ（1コマ3時間）</span></div>
+        <p class="intro">32枚の問いかけカードで、相手の想いを引き出し言葉にする「カードコーチング」を提供できる資格です。</p>
+        <details class="acc"><summary>何ができるようになる？</summary><div class="inner"><ul class="mini-list"><li>カードを使ったコーチングセッションを提供</li><li>イベント出店やオプションメニューとして活用</li><li>診断前のお客様へのアプローチにも</li></ul></div></details>
+        <details class="acc"><summary>カリキュラム（一例）</summary><div class="inner"><div class="curr-chips"><span>コーチング概論</span><span>コーチの心構え</span><span>コーチングセッション実習</span><span>カードの使い方</span><span>9キャラ心理学基礎</span></div></div></details>
+        <details class="acc"><summary>こんな方に特におすすめ</summary><div class="inner"><ul class="mini-list"><li>コーチングの基礎を身に付けたい方</li><li>他者にコーチングしたい方</li><li>すでにセッション業をしている方</li><li>9キャラ心理学の基礎を学びたい方</li><li>1日で資格取得したい方</li></ul></div></details>
+      </div>
+    </div>
+
+    <!-- ② 診断士 -->
+    <div class="course-detail is-w" id="course2">
+      <div class="ph"><img src="img/session.png" alt="診断士養成講座"></div>
+      <div class="bd">
+        <span class="cno">ADVISOR ／ 👑いちばん人気</span>
+        <h3 class="serif">診断士養成講座</h3>
+        <div class="cd-meta"><span class="cd-price">¥118,000<span>（税込）</span></span><span class="cd-dur">5コマ（1コマ3時間）</span></div>
+        <p class="intro">9キャラ心理学で、9タイプの特性・思考・価値観を読み解く資格。約30Pの診断ブックで本格的な診断セッションを提供できます。</p>
+        <details class="acc"><summary>何ができるようになる？</summary><div class="inner"><ul class="mini-list"><li>診断セッションで、その人の「活かし方」を一緒に見つける</li><li>女性の生き方・働き方・キャリアのサポート</li><li>ご自身の講座やサービスへの組み込み</li></ul></div></details>
+        <details class="acc"><summary>カリキュラム（一例）</summary><div class="inner"><div class="curr-chips"><span>9キャラ心理学徹底解説</span><span>9つのキャラと心理プロセス</span><span>性格の構造</span><span>スコア読み解き</span><span>診断のやり方</span><span>コーチングワーク解説</span></div></div></details>
+        <details class="acc"><summary>こんな方に特におすすめ</summary><div class="inner"><ul class="mini-list"><li>9キャラ心理学のプロを目指したい方</li><li>人の個性や心理に興味のある方</li><li>性格診断系が好きな方</li><li>働き方や生き方のサポートをしたい方</li><li>コーチングで人と深く関わりたい方</li></ul></div></details>
+        <details class="acc"><summary>スキルアップが目指せる</summary><div class="inner"><p>さらに上位の「おやこグラム診断士」「認定講師資格」へのスキルアップも目指せます。</p><img class="oyako-big" src="img/oyakogram.webp" alt="おやこグラム"></div></details>
+        <details class="acc"><summary>受講生の声</summary><div class="inner grid g2" style="padding-top:8px">
+          <div class="voice"><div class="stars">★★★★★</div><p>自分のタイプもわかり、事業の軌道修正ができました。自分にもお客様にも活用できています。</p><div class="name"><img class="ic" src="img/voice1-nishida.jpg" alt="西田 望美さん"><div><b>西田 望美さん</b><small>カラーセラピスト（北海道）</small></div></div></div>
+          <div class="voice"><div class="stars">★★★★★</div><p>キツイ働き方を手放し、自分の強みを生かせるように。お客様からも喜んでいただけて嬉しいです。</p><div class="name"><img class="ic" src="img/voice2-kato.jpg" alt="加藤 みずきさん"><div><b>加藤 みずきさん</b><small>マルチタスクコンサルタント（埼玉）</small></div></div></div>
+          <div class="voice"><div class="stars">★★★★★</div><p>悩むママたちに喜ばれ、やりがいを感じています。プライベートにも生かせるのが嬉しい。</p><div class="name"><img class="ic" src="img/voice3-megu.jpg" alt="めぐさん"><div><b>めぐさん</b><small>オンライン秘書講座主宰（東京）</small></div></div></div>
+          <div class="voice"><div class="stars">★★★★★</div><p>たくさんの方の夢を聞き、私自身もワクワクが増えました。横のつながりも活力になっています。</p><div class="name"><img class="ic" src="img/voice4-ramune.jpg" alt="らむねーどさん"><div><b>らむねーどさん</b><small>自己肯定感講師（新潟）</small></div></div></div>
+        </div></details>
+        <details class="acc"><summary>受講特典</summary><div class="inner"><div class="perks">
+          <div class="perk"><span class="ic">1</span><div><h4>活動サポートアプリ＆コンサル 無料 <span class="pr">（12,000円相当）</span></h4><p>あなたのタイプに合わせてSNS・マーケをアドバイス（希望制）。</p></div></div>
+          <div class="perk"><span class="ic">2</span><div><h4>セッションキット <span class="pr">（3,500円相当）</span></h4><p>診断ブック3冊＋シートデータ。その日からモニター提供できます。</p></div></div>
+          <div class="perk"><span class="ic">3</span><div><h4>起業スクール半額 <span class="pr">（59,000円相当）</span></h4><p>マインド・マーケ・SNSを学べる動画スクールを半額に。※受講を強制するものではございません。</p></div></div>
+          <div class="perk"><span class="ic">4</span><div><h4>セカンドオピニオン <span class="pr">（3ヶ月 何度でも無料）</span></h4><p>読み解きをほし乃が直接フルサポート。安心して提供できます。</p></div></div>
+          <div class="perk"><span class="ic">5</span><div><h4>診断アプリ <span class="pr">（永久無料）</span></h4><p>診断の集計や読み解きをサポートする診断士専用アプリでセッションを応援。</p></div></div>
+          <div class="perk"><span class="ic">6</span><div><h4>毎月の無料勉強会 <span class="pr">（永久無料）</span></h4><p>毎月9日の夜に約1時間。傾聴・インナーチャイルド・マーケ・キャラ読み解きなど、これまでの動画約35本も視聴期限なしで公開。</p></div></div>
+        </div></div></details>
+      </div>
+    </div>
+
+    <!-- ③ W資格 -->
+    <div class="course-detail" id="courseW">
+      <div class="ph"><img src="img/tools.png" alt="W資格取得講座"></div>
+      <div class="bd">
+        <span class="cno">W QUALIFICATION</span>
+        <h3 class="serif">W資格取得講座</h3>
+        <div class="cd-meta"><span class="cd-price">¥148,000<span>（税込）</span></span><span class="cd-dur">7コマ（カードコーチ＋診断士）</span></div>
+        <p class="intro">①カードコーチ＋②診断士、2つの資格をまとめて取得できる人気コース。特典もさらに手厚くなり、いちばんお得に学べます。</p>
+        <details class="acc" open><summary>W資格はここがすごい！</summary><div class="inner"><div class="wsugoi"><p>診断セッションとカードコーチングを組み合わせた、満足度の高いセッションや、お客様のサポート業が可能になります。両方を使いこなす専門家として活動できます。</p></div></div></details>
+        <details class="acc"><summary>こんな方に特におすすめ</summary><div class="inner"><ul class="mini-list"><li>9キャラ心理学のエキスパートを目指したい方</li><li>個性に合わせたセッションを提供したい方</li><li>手厚いフォローで人をサポートしたい方</li><li>心理学の知識もスキルも手に入れたい方</li><li>コーチングを天職にしたい方</li></ul></div></details>
+        <details class="acc"><summary>受講特典がさらに手厚く！</summary><div class="inner"><p style="font-size:13px;color:var(--ink-soft);margin:0 0 10px">診断士養成講座の受講特典（1〜6）すべてに加えて、さらに…</p><div class="perks">
+          <div class="perk"><span class="ic">1</span><div><h4>活動サポートアプリ＆コンサル 無料 <span class="pr">（12,000円相当）</span></h4><p>あなたのタイプに合わせてSNS・マーケをアドバイス（希望制）。</p></div></div>
+          <div class="perk"><span class="ic">2</span><div><h4>セッションキット <span class="pr">（3,500円相当）</span></h4><p>診断ブック3冊＋シートデータ。その日からモニター提供できます。</p></div></div>
+          <div class="perk"><span class="ic">3</span><div><h4>起業スクール半額 <span class="pr">（59,000円相当）</span></h4><p>マインド・マーケ・SNSを学べる動画スクールを半額に。※受講を強制するものではございません。</p></div></div>
+          <div class="perk"><span class="ic">4</span><div><h4>セカンドオピニオン <span class="pr">（3ヶ月 何度でも無料）</span></h4><p>読み解きをほし乃が直接フルサポート。安心して提供できます。</p></div></div>
+          <div class="perk"><span class="ic">5</span><div><h4>診断アプリ <span class="pr">（永久無料）</span></h4><p>診断の集計や読み解きをサポートする診断士専用アプリでセッションを応援。</p></div></div>
+          <div class="perk"><span class="ic">6</span><div><h4>毎月の無料勉強会 <span class="pr">（永久無料）</span></h4><p>毎月9日の夜に約1時間。これまでの動画約35本も視聴期限なしで公開。</p></div></div>
+          <div class="perk plus"><span class="ic">7</span><div><h4>練習セッション <span class="pr">（無料／希望制）</span></h4><p>カードコーチングや診断セッションの練習で、自信を持ってクライアントの前に立てるように。</p></div></div>
+        </div></div></details>
+        <a class="btn-sm" href="https://belovedcareer.stores.jp/?category_id=61fb1dbde85926248503a2a2" target="_blank" rel="noopener">開講日程・お申し込みへ ↓</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== いずれの資格にも共通の3つの魅力 ===== -->
+<section class="soft">
+  <div class="wrap">
+    <div class="sec-head"><span class="script">Features</span><h2 class="sec-title serif">いずれの資格にも<br><span class="hl">共通する3つの魅力</span></h2></div>
+    <div class="grid g3" style="margin-top:26px">
+      <div class="merit"><span class="no">1</span><h3>自分自身のメンタルケアができる</h3><p>どの資格も、学ぶことで取得者ご自身のメンタルケアやセルフコーチングに役立てられます。</p></div>
+      <div class="merit"><span class="no">2</span><h3>卒業後のサポートが手厚い</h3><p>勉強会やイベントなど卒業後も継続的に無料でサポート。副業・起業がはじめての方へのサポートも充実しています。</p></div>
+      <div class="merit"><span class="no">3</span><h3>自分のペースで学べる</h3><p>短期で取りたい、じっくり取りたい。個人のペースに合わせて日程を組むことができます。</p></div>
+    </div>
+    <div class="group-photo">
+      <img src="img/group.jpg" alt="受講生・診断士の交流会">
+      <div class="cap">オンラインだけでなく、時にはリアルでの交流も！</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 開講日程・概要 ===== -->
+<section id="price">
+  <div class="wrap narrow">
+    <div class="sec-head"><span class="script">Outline</span><h2 class="sec-title serif">開講日程・受講概要</h2></div>
+    <div class="spec">
+      <div class="row"><div class="k">開講日程</div><div class="v">営業日（火・木・金）の 9:00〜16:00 の中で受け付けます。<small>※1コマ＝3時間なので半日で受講できます／午前＋午後で2コマ受講してもOK／日程はご相談のうえ決定します</small></div></div>
+      <div class="row"><div class="k">受講形式</div><div class="v">ZOOMにて開講。<small>※試験合格後に資格認定（受験料無料）／録画シェアあり／お子様同席OK</small></div></div>
+      <div class="row"><div class="k">含まれるもの</div><div class="v">テキスト・診断ブック・キャリアグラムカード・コーチングシート。<small>※合格後：PDFディプロマ・販促データ・限定グループご招待 など</small></div></div>
+    </div>
+    <div class="cta-row" style="margin-bottom:0"><a class="btn btn-primary btn-wide" href="https://belovedcareer.stores.jp/?category_id=61fb1dbde85926248503a2a2" target="_blank" rel="noopener">開講日程・お申し込みはこちら</a></div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="soft">
+  <div class="wrap narrow">
+    <div class="sec-head"><span class="script" style="font-family:'Zen Maru Gothic',sans-serif;font-style:normal;letter-spacing:.22em;font-size:16px">Q &amp; A</span><h2 class="sec-title serif">よくある質問</h2></div>
+    <div class="faq">
+      <details><summary>どの資格から受ければいいですか？</summary><div class="a">特に順序に決まりはなく、お好きなものをお選びいただけます。ご予算や学べる内容、提供したいセッションなどを考慮してお選びください。両方まとめて学べるW資格取得講座がいちばんお得で人気です。</div></details>
+      <details><summary>平日日中は仕事をしているため日程が合いません。</summary><div class="a">申し訳ございません。診断士養成講座については他の認定エキスパートも開講しておりますので、エキスパートからのご受講もご検討ください（<a href="https://9chara-psychology.jp/professional/" target="_blank" rel="noopener">▶︎認定エキスパート一覧</a>）。<br>カードコーチ養成講座は全2コマのうち前半1コマを動画受講、後半1コマのみお時間を合わせて演習でき、後半の演習は平日夜も受講可能です。ご希望の方は公式LINE（<a href="https://lin.ee/oALqsPL" target="_blank" rel="noopener">https://lin.ee/oALqsPL</a>）の個別メッセージからお問い合わせください。</div></details>
+      <details><summary>起業していなくても受講できますか？</summary><div class="a">もちろん可能です。ご自身のために学ぶ方も増えています。活動したい方には特典の活動サポートで伴走します。</div></details>
+      <details><summary>子ども連れでも大丈夫ですか？</summary><div class="a">同席大歓迎です。私自身ママなので気兼ねなく受講いただけるよう配慮します。女性限定講座なので授乳などもOKです。</div></details>
+      <details><summary>女性限定ですか？</summary><div class="a">成人女性限定の講座です。男性・未成年の方のご受講はご遠慮いただいております。</div></details>
+      <details><summary>受講すれば資格を取得できますか？</summary><div class="a">修了後のオンライン試験に合格した方へ授与します。再試験料は無料で何度でも挑戦できます。</div></details>
+      <details><summary>診断を受けていなくても受講できますか？</summary><div class="a">大丈夫です。講座内で診断方法をお伝えするので、ご自身で診断できるようになります。</div></details>
+      <details><summary>分割払いはできますか？</summary><div class="a">クレジットカード一括を選び、カード会社で分割をお申込みください。PayPay・ペイディ・楽天payなどもご利用いただけます。</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 講師 ===== -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="script">Instructor</span><h2 class="sec-title serif">講師紹介</h2></div>
+    <div class="teacher">
+      <div class="photo"><img src="img/teacher2.webp" alt="ほし乃ゆかり"></div>
+      <div>
+        <div class="name"><b class="serif">ほし乃ゆかり</b><small>セルフキャラ育成協会 代表／じぶん研究家</small></div>
+        <p>妊娠・出産を機に二度の退職を経験し、デザイナーとして独立。売上に悩む中でコーチングとエニアグラム心理学に出会い、学びをスタート。学んだことを実践したことで自信と自分らしさを取り戻し、1ヶ月で売上5倍を達成。現在は月収7桁を超えるまでになりました。</p>
+        <p>この成功体験からオリジナルメソッド「キャリアグラム診断」を開発。全国の診断士とともに、多くの女性の「自分を生きる」サポートを続けています。</p>
+        <div class="vision">
+          <b>目指すのは「一家に一人、メンタルコーチがいる社会」。</b>
+          <p style="margin:8px 0 0;font-size:13.5px">現代女性が抱える生きづらさを、自分らしさを取り戻すことで解消する。9キャラ心理学を学ぶことで、きっと実現できると信じています。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 最終CTA ===== -->
+<section class="final" id="apply">
+  <div class="wrap narrow">
+    <h2 class="serif">選ばれ、喜ばれ、誰かを支える。<br>そんな仕事をあなたのキャリアに。</h2>
+    <p>生き方に悩む女性が多い現代。その答えを見つけるサポートをするお仕事です。</p>
+    <p>それはAIには決してできない、コミュニケーションを介したお仕事。あなたにしかできないお仕事です。</p>
+    <div class="cta-row"><a class="btn btn-primary btn-wide" href="https://belovedcareer.stores.jp/?category_id=61fb1dbde85926248503a2a2" target="_blank" rel="noopener">開講日程・お申し込みはこちら</a></div>
+  </div>
+</section>
+
+<footer class="foot">
+  <b>セルフキャラ育成協会</b>
+  9キャラ心理学<br>
+  <a href="#">特定商取引法に関する表記</a>　｜　<a href="https://9chara-psychology.jp/" target="_blank" rel="noopener">協会HP</a><br>
+  <span style="opacity:.7;display:inline-block;margin-top:8px">Copyright 2025 セルフキャリア育成協会</span>
+</footer>
+
+<div class="sticky-cta"><a class="btn btn-primary" href="https://belovedcareer.stores.jp/?category_id=61fb1dbde85926248503a2a2" target="_blank" rel="noopener">開講日程・お申し込みはこちら</a></div>
+
+</body>
+</html>
